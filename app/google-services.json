@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "343531312924",
+    "project_id": "dreamexplorer-a695e",
+    "storage_bucket": "dreamexplorer-a695e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:343531312924:android:dcc45bbbac2165ceb24cd9",
+        "android_client_info": {
+          "package_name": "com.example.dream_explorer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhIriULcENj5TOuZ4bl8YhrED8UBc1NGA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

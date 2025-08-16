@@ -1,0 +1,96 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" tools:context=".jakhu">
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="270dp"
+        android:layout_height="452dp"
+        android:layout_marginBottom="324dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.496"
+        app:layout_constraintStart_toStartOf="parent"
+        app:srcCompat="@drawable/jakhu" />
+
+    <EditText
+        android:id="@+id/editTextText2"
+        android:layout_width="365dp"
+        android:layout_height="47dp"
+        android:layout_marginBottom="348dp"
+        android:ems="10"
+        android:inputType="text"
+        android:text=" Jakhu Temple, Jakhu Hill, Shimla"
+        android:textSize="19dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent" />
+    <ImageView android:id="@+id/location2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="364dp" android:clickable="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.002" app:layout_constraintStart_toStartOf="parent" app:srcCompat="@drawable/locationicon"/>
+    <TextView android:id="@+id/textView3" android:layout_width="406dp" android:layout_height="202dp" android:layout_marginBottom="64dp" android:text="Jakhu Temple is a famous Hindu shrine located on Jakhu Hill, the highest point in Shimla, Himachal Pradesh. Dedicated to Lord Hanuman, it holds religious significance and is linked to the Ramayana legend. The temple features a towering Hanuman statue visible from many parts of the city. Surrounded by lush forests and friendly monkeys, it offers stunning views. It’s a peaceful spot for both devotees and tourists." android:textSize="16dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintStart_toStartOf="parent"/>
+
+    <ImageView android:id="@+id/bookmarkicon2" android:layout_width="37dp" android:layout_height="35dp" android:layout_marginBottom="12dp" android:clickable="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.957" app:layout_constraintStart_toStartOf="parent" app:srcCompat="@drawable/bookmarkicon"/>
+    <ImageView android:id="@+id/bookmarkedicon2" android:layout_width="37dp" android:layout_height="35dp" android:layout_marginBottom="12dp" android:clickable="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.957" app:layout_constraintStart_toStartOf="parent" app:srcCompat="@drawable/bookmarkedicon" android:visibility="gone"/>
+    <TextView android:id="@+id/clickhere2" android:layout_width="155dp" android:layout_height="23dp" android:layout_marginBottom="60dp" android:clickable="true" android:text="Click here to know more" android:textColor="#C30363F2" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintStart_toStartOf="parent"/>
+
+    <ImageView
+        android:id="@+id/wikipedia2"
+        android:layout_width="41dp"
+        android:layout_height="34dp"
+        android:layout_marginBottom="4dp"
+        android:clickable="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.043"
+        app:layout_constraintStart_toStartOf="parent"
+        app:srcCompat="@drawable/wikipedia" />
+
+    <TextView
+        android:id="@+id/rating1"
+        android:layout_width="92dp"
+        android:layout_height="38dp"
+        android:layout_marginEnd="68dp"
+        android:layout_marginBottom="40dp"
+        android:orientation="horizontal"
+        android:text="4.6"
+        android:textSize="20dp"
+        app:layout_constraintBottom_toTopOf="@+id/textView3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toEndOf="@+id/ratingBar" />
+
+    <LinearLayout android:layout_width="132dp" android:layout_height="37dp" android:layout_marginTop="4dp" android:background="@drawable/box" android:gravity="center_vertical" android:orientation="horizontal" android:padding="8dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.003" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/ratingBar">
+        <ImageView android:id="@+id/hourglass1" android:layout_width="24dp" android:layout_height="24dp" android:layout_marginEnd="8dp" android:contentDescription="Duration icon" android:src="@drawable/hourglass"/>
+        <TextView android:id="@+id/time1" android:layout_width="94dp" android:layout_height="17dp" android:text="1 hour(varies)" android:textColor="#000000" android:textSize="12sp"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="123dp" android:layout_height="39dp" android:layout_marginTop="4dp" android:background="@drawable/box" android:gravity="center_vertical" android:orientation="horizontal" android:padding="8dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/ratingBar">
+        <ImageView android:id="@+id/rupee1" android:layout_width="24dp" android:layout_height="24dp" android:layout_marginEnd="8dp" android:contentDescription="rupee" android:src="@drawable/rupeelogo"/>
+        <TextView android:id="@+id/textView8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="₹400(fortrip)" android:textColor="#000000" android:textSize="12sp"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="123dp" android:layout_height="39dp" android:layout_marginTop="4dp" android:background="@drawable/box" android:gravity="center_vertical" android:orientation="horizontal" android:padding="8dp" android:id="@+id/hotellayout1" android:clickable="true" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.989" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/ratingBar">
+        <ImageView android:id="@+id/hotel" android:layout_width="24dp" android:layout_height="24dp" android:layout_marginEnd="8dp" android:contentDescription="Building" android:src="@drawable/hotel"/>
+        <TextView android:id="@+id/hoteltext2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Hotels nearby" android:textColor="#000000" android:textSize="12sp"/>
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/imageView7"
+        android:layout_width="49dp"
+        android:layout_height="37dp"
+        android:layout_marginTop="32dp"
+        android:clickable="true"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/arrowleft" />
+
+    <RatingBar
+        android:id="@+id/ratingBar"
+        android:layout_width="242dp"
+        android:layout_height="43dp"
+        android:layout_marginEnd="136dp"
+        android:layout_marginBottom="312dp"
+        android:progressTint="#FFB700"
+        android:rating="4.6"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

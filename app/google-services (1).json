@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "573692151724",
+    "project_id": "dreamexplorer-cb1b2",
+    "storage_bucket": "dreamexplorer-cb1b2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:573692151724:android:9a333d4b3df2f88ecfdc09",
+        "android_client_info": {
+          "package_name": "com.example.dream_explorer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFdXYbW9jE-wWDTwPe-Fvou5djfodh930"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

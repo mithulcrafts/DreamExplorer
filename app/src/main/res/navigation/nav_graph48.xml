@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph48"
+    app:startDestination="@id/First48Fragment">
+
+    <fragment
+        android:id="@+id/First48Fragment"
+        android:name="com.example.dream_explorer.First48Fragment"
+        android:label="@string/first_fragment_label"
+        tools:layout="@layout/fragment_first48">
+
+        <action
+            android:id="@+id/action_First48Fragment_to_Second48Fragment"
+            app:destination="@id/Second48Fragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/Second48Fragment"
+        android:name="com.example.dream_explorer.Second48Fragment"
+        android:label="@string/second_fragment_label"
+        tools:layout="@layout/fragment_second48">
+
+        <action
+            android:id="@+id/action_Second48Fragment_to_First48Fragment"
+            app:destination="@id/First48Fragment" />
+    </fragment>
+</navigation>

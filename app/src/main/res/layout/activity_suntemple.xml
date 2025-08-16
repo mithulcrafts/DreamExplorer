@@ -1,0 +1,95 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" tools:context=".SunTemple">
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="427dp"
+        android:layout_height="517dp"
+        android:layout_marginBottom="284dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:srcCompat="@drawable/suntemple" />
+
+    <EditText
+        android:id="@+id/editTextText2"
+        android:layout_width="360dp"
+        android:layout_height="52dp"
+        android:layout_marginBottom="344dp"
+        android:ems="10"
+        android:inputType="text"
+        android:text=" Sun Temple , Gwalior , Madhya Pradesh"
+        android:textSize="15dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ImageView
+        android:id="@+id/location2"
+        android:layout_width="30dp"
+        android:layout_height="35dp"
+        android:layout_marginBottom="352dp"
+        android:clickable="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:srcCompat="@drawable/locationicon" />
+    <TextView android:id="@+id/textView3" android:layout_width="406dp" android:layout_height="202dp" android:layout_marginBottom="60dp" android:text="The Sun Temple in Gwalior, also known as Surya Mandir, was constructed in 1988 by the industrialist G.D. Birla. It is a modern temple that draws inspiration from the famous Sun Temple at Konark in Odisha.The temple is dedicated to the Sun God and is located in a garden called Surya Van or Surya Garden. " android:textSize="18dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintStart_toStartOf="parent"/>
+
+    <ImageView android:id="@+id/bookmarkicon2" android:layout_width="37dp" android:layout_height="35dp" android:layout_marginBottom="12dp" android:clickable="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.957" app:layout_constraintStart_toStartOf="parent" app:srcCompat="@drawable/bookmarkicon"/>
+    <ImageView android:id="@+id/bookmarkedicon2" android:layout_width="37dp" android:layout_height="35dp" android:layout_marginBottom="12dp" android:clickable="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.957" app:layout_constraintStart_toStartOf="parent" app:srcCompat="@drawable/bookmarkedicon" android:visibility="gone"/>
+    <TextView android:id="@+id/clickhere2" android:layout_width="155dp" android:layout_height="23dp" android:layout_marginBottom="48dp" android:clickable="true" android:text="Click here to know more" android:textColor="#C30363F2" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintStart_toStartOf="parent"/>
+
+    <ImageView
+        android:id="@+id/wikipedia2"
+        android:layout_width="41dp"
+        android:layout_height="34dp"
+        android:layout_marginBottom="12dp"
+        android:clickable="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.027"
+        app:layout_constraintStart_toStartOf="parent"
+        app:srcCompat="@drawable/wikipedia" />
+
+    <TextView
+        android:id="@+id/rating1"
+        android:layout_width="92dp"
+        android:layout_height="38dp"
+        android:layout_marginEnd="68dp"
+        android:layout_marginBottom="40dp"
+        android:orientation="horizontal"
+        android:text="4.9"
+        android:textSize="20dp"
+        app:layout_constraintBottom_toTopOf="@+id/textView3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.03"
+        app:layout_constraintStart_toEndOf="@+id/ratingBar" />
+
+    <LinearLayout android:layout_width="132dp" android:layout_height="37dp" android:layout_marginTop="4dp" android:background="@drawable/box" android:gravity="center_vertical" android:orientation="horizontal" android:padding="8dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.003" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/ratingBar">
+        <ImageView android:id="@+id/hourglass1" android:layout_width="24dp" android:layout_height="24dp" android:layout_marginEnd="8dp" android:contentDescription="Duration icon" android:src="@drawable/hourglass"/>
+        <TextView android:id="@+id/time1" android:layout_width="94dp" android:layout_height="17dp" android:text="30-45 mins" android:textColor="#000000" android:textSize="12sp"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="123dp" android:layout_height="39dp" android:layout_marginTop="4dp" android:background="@drawable/box" android:gravity="center_vertical" android:orientation="horizontal" android:padding="8dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/ratingBar">
+        <ImageView android:id="@+id/rupee1" android:layout_width="24dp" android:layout_height="24dp" android:layout_marginEnd="8dp" android:contentDescription="rupee" android:src="@drawable/rupeelogo"/>
+        <TextView android:id="@+id/textView8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Free Entrance" android:textColor="#000000" android:textSize="12sp"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/hotellayout1" android:layout_width="123dp" android:layout_height="39dp" android:layout_marginTop="4dp" android:background="@drawable/box" android:clickable="true" android:gravity="center_vertical" android:orientation="horizontal" android:padding="8dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.982" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/ratingBar">
+        <ImageView android:id="@+id/hotel" android:layout_width="24dp" android:layout_height="24dp" android:layout_marginEnd="8dp" android:contentDescription="Building" android:src="@drawable/hotel"/>
+        <TextView android:id="@+id/hoteltext2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Hotels nearby" android:textColor="#000000" android:textSize="12sp"/>
+    </LinearLayout>
+    <ImageView android:id="@+id/imageView7" android:layout_width="49dp" android:layout_height="37dp" android:clickable="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.005" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_bias="0.023" app:srcCompat="@drawable/arrowleft"/>
+
+    <RatingBar
+        android:id="@+id/ratingBar"
+        android:layout_width="242dp"
+        android:layout_height="43dp"
+        android:layout_marginEnd="128dp"
+        android:layout_marginBottom="308dp"
+        android:progressTint="#FFB700"
+        android:rating="4.9"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

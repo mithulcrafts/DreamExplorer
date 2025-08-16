@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Dream_explorer"
+        tools:targetApi="31">
+        <activity
+            android:name=".hillstation"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".rockgarden"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".tigerhill"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".sundarban"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".kaziranga"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".periyar"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".corbett"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".gir"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".wildlife"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".placedetailsactivity"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".magnetic_hill"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".shantistupa"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".pangong"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".lehpalace"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".lah"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".fcity"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".explore"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".devotionalplaces"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".ramojifilmcity"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".hussainsagar"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".charminar"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".jaivilaspalace"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".suntemple"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".gwaliorfort"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".redfort"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".qutabminar"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".indiagate"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".humayunstomb"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".tajmahal"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".artgallery"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".agrafort"
+            android:exported="false" />
+        <activity
+            android:name=".juhubeach"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".gatewayofindia"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".churchatridge"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".greenvalley"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".jakhu"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".somnath"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".dwarka"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".Kutch"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".hyderabad"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".goa"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".jaipur"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".mumbai"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".agra"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".gwalior"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".westgujarat"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".delhi"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".leh"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".shimla"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".tirupati"
+            android:exported="false" />
+        <activity
+            android:name=".tirupatimaintemple"
+            android:exported="false"
+            android:theme="@style/Theme.Dream_explorer" />
+        <activity
+            android:name=".place1"
+            android:exported="false" />
+        <activity
+            android:name=".Dashboard"
+            android:exported="false" />
+        <activity
+            android:name=".signuppage"
+            android:exported="false" />
+        <activity
+            android:name=".login_page2"
+            android:exported="false" />
+        <activity
+            android:name=".Login_Page"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>
